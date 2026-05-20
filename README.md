@@ -57,6 +57,3 @@ When the LED and LDR face each other, they create an optical feedback loop which
 - Ambient lighting systems
 - Basic home automation projects
 
-## License
-
-MIT License
